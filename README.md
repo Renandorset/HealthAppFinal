@@ -1,6 +1,6 @@
 # HealthApp
 
-A clinic management system built with ASP.NET Core and Razor Pages. Patients, doctors and admins each sign in to their own area. Built as a college project.
+A clinic management system built with ASP.NET Core and Razor Pages. Patients, doctors and admins each sign in to their own area. Built as a group college project with [BaarbCampos](https://github.com/BaarbCampos).
 
 [Watch the video demo](https://drive.google.com/file/d/1ptqHvKflwE26hEsNvVbiPSeFKcpoSsq4/view?usp=drive_link)
 
